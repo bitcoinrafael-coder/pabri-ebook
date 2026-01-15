@@ -1,0 +1,292 @@
+# 🏭 RAFAEL EBOOK FACTORY - Setup Guide Lengkap
+
+## ✅ Checklist File Project
+
+### 📁 Root Files
+- [x] `package.json` - Dependencies & scripts
+- [x] `vite.config.js` - Vite configuration
+- [x] `tailwind.config.js` - Tailwind configuration
+- [x] `postcss.config.js` - PostCSS configuration (buat manual)
+- [x] `index.html` - HTML entry point
+- [x] `README.md` - Documentation
+
+### 📁 src/
+- [x] `main.jsx` - React entry point
+- [x] `App.jsx` - Main app component with routing
+- [x] `index.css` - Global styles & Tailwind imports
+
+### 📁 src/components/layout/
+- [x] `Navbar.jsx` - Navigation bar dengan routing
+- [x] `Footer.jsx` - Footer dengan info Rafael
+- [x] `MainLayout.jsx` - Layout wrapper
+
+### 📁 src/pages/
+- [x] `Home.jsx` - Homepage dengan hero & quick access
+- [x] `KitabPabrik.jsx` - Master SOP dengan sidebar navigation
+- [x] `PusatProduksi.jsx` - Production flow & blueprint
+- [x] `AICommandCenter.jsx` - Prompt library dengan copy function
+- [x] `ProdukEbook.jsx` - Ebook catalog
+- [x] `EbookDetail.jsx` - Detail page ebook
+- [x] `MaritimeAcademy.jsx` - Academy vision & roadmap
+- [x] `TentangRafael.jsx` - About Rafael profile
+
+---
+
+## 🚀 Quick Start (Copy-Paste Commands)
+
+### 1. Buat Folder Project
+```bash
+mkdir rafael-ebook-factory
+cd rafael-ebook-factory
+```
+
+### 2. Buat Struktur Folder
+```bash
+mkdir -p src/components/layout src/pages public
+```
+
+### 3. Buat File postcss.config.js
+```bash
+cat > postcss.config.js << 'EOF'
+export default {
+  plugins: {
+    tailwindcss: {},
+    autoprefixer: {},
+  },
+}
+EOF
+```
+
+### 4. Copy Semua Files
+Copy semua code dari artifacts yang sudah diberikan ke file-file sesuai nama.
+
+### 5. Install & Run
+```bash
+npm install
+npm run dev
+```
+
+### 6. Open Browser
+```
+http://localhost:5173
+```
+
+---
+
+## 📋 Manual File Creation Steps
+
+Jika copy-paste tidak work, buat file satu per satu:
+
+### Step 1: Root Configuration Files
+
+1. **package.json**
+   - Copy dari artifact "package.json"
+   - Simpan di root folder
+
+2. **vite.config.js**
+   - Copy dari artifact "vite.config.js"
+   - Simpan di root folder
+
+3. **tailwind.config.js**
+   - Copy dari artifact "tailwind.config.js"
+   - Simpan di root folder
+
+4. **postcss.config.js**
+   - Buat manual dengan content di atas
+   - Simpan di root folder
+
+5. **index.html**
+   - Copy dari artifact "index.html"
+   - Simpan di root folder
+
+### Step 2: Source Files
+
+6. **src/index.css**
+   - Copy dari artifact "src/index.css"
+
+7. **src/main.jsx**
+   - Copy dari artifact "src/main.jsx"
+
+8. **src/App.jsx**
+   - Copy dari artifact "src/App.jsx"
+
+### Step 3: Layout Components
+
+9. **src/components/layout/Navbar.jsx**
+   - Copy dari artifact "src/components/layout/Navbar.jsx"
+
+10. **src/components/layout/Footer.jsx**
+    - Copy dari artifact "src/components/layout/Footer.jsx"
+
+11. **src/components/layout/MainLayout.jsx**
+    - Copy dari artifact "src/components/layout/MainLayout.jsx"
+
+### Step 4: Page Components
+
+12. **src/pages/Home.jsx**
+    - Copy dari artifact "src/pages/Home.jsx"
+
+13. **src/pages/KitabPabrik.jsx**
+    - Copy dari artifact "src/pages/KitabPabrik.jsx"
+
+14. **src/pages/PusatProduksi.jsx**
+    - Copy dari artifact "src/pages/PusatProduksi.jsx"
+
+15. **src/pages/AICommandCenter.jsx**
+    - Copy dari artifact "src/pages/AICommandCenter.jsx"
+
+16. **src/pages/ProdukEbook.jsx**
+    - Copy dari artifact "src/pages/ProdukEbook.jsx"
+
+17. **src/pages/EbookDetail.jsx**
+    - Copy dari artifact "src/pages/EbookDetail.jsx"
+
+18. **src/pages/MaritimeAcademy.jsx**
+    - Copy dari artifact "src/pages/MaritimeAcademy.jsx"
+
+19. **src/pages/TentangRafael.jsx**
+    - Copy dari artifact "src/pages/TentangRafael.jsx"
+
+---
+
+## 🔍 Testing Checklist
+
+Setelah website jalan, test semua fitur:
+
+### Navigation
+- [ ] Navbar links work (all 7 pages)
+- [ ] Mobile hamburger menu works
+- [ ] Logo clicks back to home
+- [ ] Footer links work
+
+### Home Page
+- [ ] Hero section displays correctly
+- [ ] Stats cards show data
+- [ ] Quick access cards link properly
+- [ ] Core principles section visible
+
+### Kitab Pabrik
+- [ ] Sidebar navigation works
+- [ ] All 8 sections (Overview + 6 Steps + Mode) accessible
+- [ ] Copy button works on prompts
+- [ ] Prompts display correctly
+
+### Pusat Produksi
+- [ ] Production pipeline shows all 6 steps
+- [ ] Blueprint components display
+- [ ] QC checklist visible
+- [ ] Packaging section complete
+
+### AI Command Center
+- [ ] All prompts load
+- [ ] Category filter works
+- [ ] Search functionality works
+- [ ] Copy button works for all prompts
+- [ ] Prompt categories count correctly
+
+### Produk Ebook
+- [ ] All 6 ebooks display
+- [ ] Status badges show correctly
+- [ ] Click ebook goes to detail page
+- [ ] Stats display correctly
+
+### Ebook Detail
+- [ ] Detail page loads
+- [ ] All sections visible (benefits, chapters, etc)
+- [ ] Back button works
+- [ ] CTA button present
+
+### Maritime Academy
+- [ ] Vision section displays
+- [ ] Roadmap shows 4 phases
+- [ ] Learning paths complete
+- [ ] Status badges correct
+
+### Tentang Rafael
+- [ ] Profile card displays
+- [ ] Core values show
+- [ ] Big projects section complete
+- [ ] Philosophy section visible
+
+### Responsive
+- [ ] Desktop layout correct
+- [ ] Tablet layout works
+- [ ] Mobile layout functional
+- [ ] All breakpoints smooth
+
+---
+
+## 🐛 Common Issues & Solutions
+
+### Issue: `npm install` fails
+**Solution:**
+```bash
+rm -rf node_modules package-lock.json
+npm install
+```
+
+### Issue: Tailwind classes not working
+**Solution:**
+- Check `tailwind.config.js` content paths
+- Restart dev server
+- Clear browser cache
+
+### Issue: React Router not working
+**Solution:**
+- Check all imports in `App.jsx`
+- Verify `react-router-dom` version
+- Check route paths match Link paths
+
+### Issue: Icons not showing
+**Solution:**
+- Verify `lucide-react` installed
+- Check import statements
+- Clear cache and rebuild
+
+### Issue: Build fails
+**Solution:**
+```bash
+npm run build -- --debug
+```
+Check error messages and fix syntax errors.
+
+---
+
+## 🎨 Customization Tips
+
+### Change Colors
+Edit `tailwind.config.js`:
+```javascript
+colors: {
+  navy: { ... },  // Your navy shades
+  gold: { ... },  // Your gold shades
+}
+```
+
+### Change Fonts
+Edit `src/index.css`:
+```css
+@import url('your-google-font-url');
+```
+
+### Add New Page
+1. Create file in `src/pages/`
+2. Add route in `src/App.jsx`
+3. Add nav link in `src/components/layout/Navbar.jsx`
+
+---
+
+## 📞 Need Help?
+
+Jika ada error atau pertanyaan:
+1. Check console untuk error messages
+2. Verify semua files sudah di-copy dengan benar
+3. Pastikan struktur folder match
+4. Check dependencies sudah terinstall
+
+---
+
+**Ready to launch! 🚀**
+
+Disusun oleh Rafael Sukirno, CE  
+Rafael Raja Ebook Factory
